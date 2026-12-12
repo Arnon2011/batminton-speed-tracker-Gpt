@@ -1,19 +1,3 @@
-# Badminton Smash Speed Analyzer
-
-A free-to-host Streamlit web app that estimates a badminton smash’s immediate post-impact speed from a short, side-view clip. It is now designed as a **landscape-first workspace**: on a phone, turn sideways for a wider tap canvas and paired Point 1 / Point 2 views. Narrow screens automatically stack those panels.
-
-## Repository structure
-
-```text
-badminton-smash-speed-analyzer/
-├── .streamlit/
-│   └── config.toml
-├── streamlit_app.py
-├── requirements.txt
-├── packages.txt
-└── README.md
-```
-
 ## What the app does
 
 - Accepts MP4, AVI, and MOV clips up to 200 MB.
